@@ -8,7 +8,7 @@ No account is required to try the daily challenge. Start with five questions, re
 
 ## Free teaching resources
 
-[**Open Zorti Classroom — one-click team quiz and seven free lessons →**](https://zortienglish.github.io/Zorti-English/)
+[**Open Zorti Classroom — one-click team quiz, nine free lessons and a 7-day pilot →**](https://zortienglish.github.io/Zorti-English/)
 
 Teachers can launch the browser-based team quiz directly, open the printable lessons and play the original listening audio. The quiz needs no student accounts; the optional offline ZIP remains available below.
 
