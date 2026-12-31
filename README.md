@@ -22,6 +22,16 @@ An original, printable 11-page collection for A1–B1 learners. Each activity ta
 
 Teachers can print and share the resources for free. The worksheets work offline; the optional QR links take learners to Zorti.
 
+### Two more free classroom activities
+
+[Download Listening & Sound Detectives (ZIP)](https://drive.google.com/file/d/14aooVepGtyoIeJbqqpp---5ueEK7yiHr/view?usp=sharing) — printable listening and pronunciation lessons, answer keys and an original audio dialogue.
+
+### Zorti Classroom Team Quiz (offline)
+
+[Download the free classroom quiz (ZIP)](https://drive.google.com/file/d/1KwT2lxHhWCdVQdORVIiNdcniZ92SLrgP/view?usp=sharing). Extract the ZIP, then open the HTML file in your browser. Project it, choose an A1–A2 or A2–B1 level, create 2–4 teams, and let students discuss before revealing answers and awarding points. No login or internet is required to play the downloaded game. The optional end-screen QR opens the separate live Zorti website and requires internet access.
+
+**Try a two-session classroom pilot:** run a round with the same teams twice, a week apart. Record only group totals (class size, completed rounds, and whether you would repeat the activity). No student names or email addresses needed.
+
 ## Try Zorti with a class or a friend
 
 1. Play the daily challenge individually.
