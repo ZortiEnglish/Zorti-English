@@ -8,6 +8,10 @@ No account is required to try the daily challenge. Start with five questions, re
 
 ## Free teaching resources
 
+[**Open Zorti Classroom — one-click team quiz and seven free lessons →**](https://zortienglish.github.io/Zorti-English/)
+
+Teachers can launch the browser-based team quiz directly, open the printable lessons and play the original listening audio. The quiz needs no student accounts; the optional offline ZIP remains available below.
+
 [**Download Classroom Play: 5 ready-to-use English activities (PDF)**](https://drive.google.com/file/d/1R6YcNVcZ4FFjx4mbSg9Xt6-jGDWavjfb/view?usp=sharing)
 
 An original, printable 11-page collection for A1–B1 learners. Each activity takes 12–15 minutes and includes a student sheet, teacher guide and answer key or sample dialogue.
