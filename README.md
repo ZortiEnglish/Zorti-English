@@ -8,9 +8,11 @@ No account is required to try the daily challenge. Start with five questions, re
 
 ## Free teaching resources
 
-[**Open Zorti Classroom — one-click team quiz, nine free lessons and a 7-day pilot →**](https://zortienglish.github.io/Zorti-English/)
+[**Open Zorti Classroom — one-click team quiz, ten free activities and a 7-day pilot →**](https://zortienglish.github.io/Zorti-English/)
 
 Teachers can launch the browser-based team quiz directly, open the printable lessons and play the original listening audio. The quiz needs no student accounts; the optional offline ZIP remains available below.
+
+**Localized worksheets (A2–B1):** [Falsos cognatos (Português, Brasil)](https://zortienglish.github.io/Zorti-English/Zorti-Falsos-Cognatos-PT-BR.pdf) · [Falsos amigos (Español)](https://zortienglish.github.io/Zorti-English/Zorti-Falsos-Amigos-ES.pdf). Both include a 15-minute teacher guide and answer key.
 
 [**Download Classroom Play: 5 ready-to-use English activities (PDF)**](https://drive.google.com/file/d/1R6YcNVcZ4FFjx4mbSg9Xt6-jGDWavjfb/view?usp=sharing)
 
