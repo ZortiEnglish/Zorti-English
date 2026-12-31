@@ -6,11 +6,23 @@
 
 No account is required to try the daily challenge. Start with five questions, review the explanations, and share your score with a friend.
 
+**Adult learners:** If you enjoy the game, [create a free account to sync your progress](https://zorti.pages.dev/?account=signup&utm_source=github&utm_medium=organic&utm_campaign=first_players_readme&utm_content=signup). Registration is optional; the main site’s nickname, avatar and statistics are public by default and can be changed in Profile. Younger learners should use the site with a teacher or guardian.
+
+[Practice in English](https://zorti.pages.dev/?lang=en&game=daily&utm_source=github&utm_medium=organic&utm_campaign=first_players_readme&utm_content=play) · [Pratique em português](https://zorti.pages.dev/br/?utm_source=github&utm_medium=organic&utm_campaign=first_players_readme&utm_content=play_br)
+
+**7-day English Sprint:** Download a free progress passport and record your daily score and a new expression: [English](https://zortienglish.github.io/Zorti-English/Zorti-English-Sprint-Passport.pdf) · [Português (Brasil)](https://zortienglish.github.io/Zorti-English/Zorti-English-Sprint-Passport-PT-BR.pdf) · [Español](https://zortienglish.github.io/Zorti-English/Zorti-English-Sprint-Passport-ES.pdf).
+
 ## Free teaching resources
 
-[**Open Zorti Classroom — one-click team quiz, ten free activities and a 7-day pilot →**](https://zortienglish.github.io/Zorti-English/)
+[**Open Zorti Classroom — one-click team quiz, twelve free activities and a 7-day pilot →**](https://zortienglish.github.io/Zorti-English/)
 
 Teachers can launch the browser-based team quiz directly, open the printable lessons and play the original listening audio. The quiz needs no student accounts; the optional offline ZIP remains available below.
+
+**Classroom languages:** [English](https://zortienglish.github.io/Zorti-English/) · [Português (Brasil)](https://zortienglish.github.io/Zorti-English/pt-br.html) · [Español](https://zortienglish.github.io/Zorti-English/es.html).
+
+**Create your own team quiz:** [English](https://zortienglish.github.io/Zorti-English/builder.html) · [Português (Brasil)](https://zortienglish.github.io/Zorti-English/builder-pt-br.html) · [Español](https://zortienglish.github.io/Zorti-English/builder-es.html). Add up to 30 of your own questions, choose 2–4 teams and save a local reusable quiz file. No student accounts or uploads required.
+
+**Adult workplace English:** [Workplace Help Desk](https://zortienglish.github.io/Zorti-English/Zorti-Workplace-Help-Desk-Teacher-Kit.pdf) · [Job Interview Practice](https://zortienglish.github.io/Zorti-English/Zorti-Job-Interview-Practice-Teacher-Kit.pdf).
 
 **Localized worksheets (A2–B1):** [Falsos cognatos (Português, Brasil)](https://zortienglish.github.io/Zorti-English/Zorti-Falsos-Cognatos-PT-BR.pdf) · [Falsos amigos (Español)](https://zortienglish.github.io/Zorti-English/Zorti-Falsos-Amigos-ES.pdf). Both include a 15-minute teacher guide and answer key.
 
