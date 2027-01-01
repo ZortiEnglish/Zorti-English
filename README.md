@@ -2,7 +2,7 @@
 
 **Learn English. Play together.** Zorti is a browser-based English practice platform built around short daily challenges and vocabulary games.
 
-[**Play today’s free five-question challenge →**](https://zorti.pages.dev/?utm_source=github&utm_medium=organic&utm_campaign=classroom_play&utm_content=readme_daily)
+[**Play today’s free five-question challenge →**](https://zorti.pages.dev/?lang=en&game=daily&utm_source=github&utm_medium=organic&utm_campaign=classroom_play&utm_content=readme_daily)
 
 No account is required to try the daily challenge. Start with five questions, review the explanations, and share your score with a friend.
 
