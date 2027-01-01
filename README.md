@@ -10,6 +10,8 @@ No account is required to try the daily challenge. Start with five questions, re
 
 [Practice in English](https://zorti.pages.dev/?lang=en&game=daily&utm_source=github&utm_medium=organic&utm_campaign=first_players_readme&utm_content=play) · [Pratique em português](https://zorti.pages.dev/br/?utm_source=github&utm_medium=organic&utm_campaign=first_players_readme&utm_content=play_br)
 
+**Adult learners:** [Share optional, anonymous 2-minute playtest feedback](https://docs.google.com/forms/d/e/1FAIpQLScHOR6eQqe7OemveBRZLY5fge3y5F51ZrQoGqyMqfxLmdTG9g/viewform?usp=publish-editor). No name or email requested.
+
 **7-day English Sprint:** Download a free progress passport and record your daily score and a new expression: [English](https://zortienglish.github.io/Zorti-English/Zorti-English-Sprint-Passport.pdf) · [Português (Brasil)](https://zortienglish.github.io/Zorti-English/Zorti-English-Sprint-Passport-PT-BR.pdf) · [Español](https://zortienglish.github.io/Zorti-English/Zorti-English-Sprint-Passport-ES.pdf).
 
 ## Free teaching resources
